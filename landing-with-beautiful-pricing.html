@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подготовим к школе и подтянем по программе 1–9 класса</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fc;
+            color: #333;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            background: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        nav a {
+            margin-left: 30px;
+            color: #666;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #667eea;
+        }
+
+        .cta-header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .cta-header:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            animation: slideDown 0.6s ease;
+        }
+
+        .hero p {
+            font-size: 20px;
+            opacity: 0.95;
+            margin-bottom: 40px;
+            animation: slideDown 0.8s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: slideDown 1s ease;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 16px 40px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #667eea;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stat {
+            background: rgba(255,255,255,0.15);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .stat-text {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* PROBLEMS SECTION */
+        .problems {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .problem-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            border-left: 4px solid #667eea;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+
+        .problem-icon {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .problem-card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .problem-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* APPROACH SECTION */
+        .approach {
+            background: linear-gradient(135deg, #f5f7ff 0%, #f8f1ff 100%);
+            padding: 80px 20px;
+            margin: 80px 0;
+        }
+
+        .approach-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .approach h2 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #333;
+        }
+
+        .approach p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .quote {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+            border-left: 4px solid #667eea;
+            font-style: italic;
+            color: #667eea;
+            font-size: 18px;
+        }
+
+        /* PRICING SECTION */
+        .pricing-section {
+            max-width: 1300px;
+            margin: 100px auto;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 30px;
+        }
+
+        .pricing-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .pricing-header h2 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .pricing-header p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 40px;
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 14px 32px;
+            border: none;
+            background: white;
+            color: #667eea;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .tab-btn.active {
+            background: white;
+            color: #667eea;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.9);
+            color: #667eea;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            border-left: 6px solid #667eea;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .card.featured {
+            border-left: 6px solid #667eea;
+            transform: translateY(-20px);
+        }
+
+        .card.featured:hover {
+            transform: translateY(-25px);
+        }
+
+        .badge {
+            position: absolute;
+            top: 25px;
+            right: -15px;
+            background: linear-gradient(135deg, #ff4757, #ff6348);
+            color: white;
+            padding: 6px 20px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 11px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 15px rgba(255, 71, 87, 0.4);
+            white-space: nowrap;
+            letter-spacing: 0.5px;
+            transform: rotate(25deg);
+        }
+
+        .card-title {
+            font-size: 26px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .card-subtitle {
+            font-size: 14px;
+            color: #999;
+            margin-bottom: 25px;
+        }
+
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .card.featured .price {
+            color: #ff4757;
+        }
+
+        .price-details {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #f0f0f0;
+            line-height: 1.6;
+        }
+
+        .price-per-hour {
+            font-size: 16px;
+            color: #667eea;
+            font-weight: 700;
+            display: block;
+            margin-top: 8px;
+            background: #f0e6ff;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border-left: none;
+            text-align: center;
+        }
+
+        .features {
+            list-style: none;
+            margin-bottom: 30px;
+            flex-grow: 1;
+        }
+
+        .features li {
+            padding: 12px 0;
+            color: #555;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #f5f5f5;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        .features li:before {
+            content: "✓";
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            margin-right: 12px;
+            font-size: 14px;
+            line-height: 24px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: auto;
+        }
+
+        .cta-button {
+            width: 100%;
+            padding: 14px 24px;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button.primary {
+            background: #667eea;
+            color: white;
+            box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+        }
+
+        .cta-button.primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(102, 126, 234, 0.6);
+            background: #5568d3;
+        }
+
+        .cta-button.secondary {
+            background: #f0f0f0;
+            color: #667eea;
+            border: 2px solid #e0e0e0;
+        }
+
+        .cta-button.secondary:hover {
+            background: #e8e8e8;
+            border-color: #667eea;
+            color: #667eea;
+        }
+
+        .info-block {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 30px;
+            border: none;
+        }
+
+        .info-block h3 {
+            color: #333;
+            margin-bottom: 25px;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .info-block ul {
+            list-style: none;
+            columns: 2;
+            column-gap: 50px;
+        }
+
+        .info-block li {
+            padding: 10px 0;
+            color: #555;
+            margin-bottom: 5px;
+            line-height: 1.6;
+        }
+
+        .info-block li:before {
+            content: "→ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* MODAL STYLES */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            animation: fadeIn 0.3s ease;
+            overflow-y: auto;
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background-color: white;
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 700px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 20px;
+        }
+
+        .modal-header h2 {
+            font-size: 32px;
+            color: #333;
+            margin: 0;
+        }
+
+        .modal-close {
+            font-size: 28px;
+            font-weight: bold;
+            color: #999;
+            cursor: pointer;
+            transition: color 0.2s;
+            border: none;
+            background: none;
+            padding: 0;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-close:hover {
+            color: #667eea;
+        }
+
+        .modal-details {
+            margin-bottom: 30px;
+        }
+
+        .modal-details h3 {
+            color: #667eea;
+            font-size: 16px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .modal-details p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+
+        .modal-details ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .modal-details li {
+            padding: 10px 0;
+            color: #555;
+            padding-left: 30px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .modal-details li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .modal-footer {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .modal-footer button {
+            flex: 1;
+            padding: 14px 24px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .modal-footer .primary {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+        }
+
+        .modal-footer .primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(102, 126, 234, 0.6);
+        }
+
+        .modal-footer .secondary {
+            background: #f5f5f5;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .modal-footer .secondary:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        /* RESULTS SECTION */
+        .results {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            margin: 100px 0;
+        }
+
+        .results-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .results h2 {
+            font-size: 42px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .result-item {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .result-number {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .result-text {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+
+        /* PRINCIPLES SECTION */
+        .principles {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .principles h2 {
+            font-size: 42px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .principle {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .principle:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+        }
+
+        .principle-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .principle h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .principle p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* TEACHER SECTION */
+        .teachers {
+            background: #f8f9fc;
+            padding: 80px 20px;
+            margin: 100px 0;
+        }
+
+        .teachers-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .teachers h2 {
+            font-size: 42px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .teacher-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+
+        .teacher-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+        }
+
+        .teacher-avatar {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 64px;
+            color: white;
+        }
+
+        .teacher-info {
+            padding: 25px;
+        }
+
+        .teacher-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .teacher-subject {
+            font-size: 14px;
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .teacher-bio {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .teacher-quote {
+            font-style: italic;
+            color: #764ba2;
+            font-size: 13px;
+            line-height: 1.5;
+            padding: 15px;
+            background: #f8f9fc;
+            border-left: 3px solid #667eea;
+            border-radius: 4px;
+        }
+
+        /* FAQ SECTION */
+        .faq {
+            max-width: 900px;
+            margin: 100px auto;
+            padding: 0 20px;
+        }
+
+        .faq h2 {
+            font-size: 42px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        .faq-item {
+            background: white;
+            border: 2px solid #f0f0f0;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            border-color: #667eea;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.1);
+        }
+
+        .faq-question {
+            padding: 20px;
+            font-weight: 600;
+            color: #333;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 16px;
+        }
+
+        .faq-toggle {
+            font-size: 20px;
+            color: #667eea;
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 20px 20px 20px;
+            color: #666;
+            line-height: 1.8;
+            border-top: 1px solid #f0f0f0;
+            display: none;
+            background: #f8f9fc;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* FORM SECTION */
+        .form-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            margin-top: 100px;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .form-section h2 {
+            font-size: 36px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .form-section p {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 16px;
+            opacity: 0.95;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255,255,255,0.2);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 16px;
+            background: white;
+            color: #667eea;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #667eea;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .card.featured {
+                transform: scale(1);
+            }
+
+            .card.featured:hover {
+                transform: translateY(-10px);
+            }
+
+            .info-block ul {
+                columns: 1;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">🎓 Хочу учиться</div>
+            <nav>
+                <a href="#programs">Программы</a>
+                <a href="#method">Методика</a>
+                <a href="#results">Результаты</a>
+                <a href="#faq">Вопросы</a>
+            </nav>
+            <a href="#form" class="cta-header">Записаться</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Подготовим к школе и подтянем по программе 1–9 класса</h1>
+            <p>Без слёз над домашкой и репетитора «с указкой»</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="document.getElementById('form').scrollIntoView({behavior: 'smooth'});">Первое занятие — бесплатно</button>
+                <button class="btn-secondary" onclick="alert('Узнайте подробнее о наших программах')">Узнать больше</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-text">детей готовы к школе</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">1 200+</div>
+                    <div class="stat-text">выпускников</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">8 лет</div>
+                    <div class="stat-text">на рынке</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">📜</div>
+                    <div class="stat-text">Лицензия МОН</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMS SECTION -->
+    <section class="problems">
+        <h2 class="section-title">Узнаёте ситуацию?</h2>
+        <div class="problems-grid">
+            <div class="problem-card">
+                <div class="problem-icon">🎒</div>
+                <h3>Для дошкольников</h3>
+                <p>Ему 6, в сентябре в школу — а он не знает буквы и считает только до десяти</p>
+            </div>
+            <div class="problem-card">
+                <div class="problem-icon">😰</div>
+                <h3>Не может усидеть</h3>
+                <p>Не может провести на одном месте дольше пяти минут — как он будет на уроке?</p>
+            </div>
+            <div class="problem-card">
+                <div class="problem-icon">😶</div>
+                <h3>Стеснительный</h3>
+                <p>Стесняется отвечать вслух и замолкает рядом с незнакомыми взрослыми</p>
+            </div>
+            <div class="problem-card">
+                <div class="problem-icon">😭</div>
+                <h3>Школьники</h3>
+                <p>Делаем уроки до десяти вечера — со слезами, моими и его</p>
+            </div>
+            <div class="problem-card">
+                <div class="problem-icon">📉</div>
+                <h3>Тройки по математике</h3>
+                <p>Не понимает условие, угадывает ответ, отстаёт от класса</p>
+            </div>
+            <div class="problem-card">
+                <div class="problem-icon">📢</div>
+                <h3>Учитель сказала</h3>
+                <p>Не тянет программу, отстаёт от класса — уже слышим это от учителя</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- APPROACH SECTION -->
+    <section class="approach" id="method">
+        <div class="approach-content">
+            <h2>Наш подход: мы не повторяем школу — учим иначе</h2>
+            <p><strong>«Хочу учиться»</strong> — это детский образовательный центр с игровой методикой, где ребёнок хочет приходить на занятия.</p>
+            <p>Мы не ставим плохих оценок, не сравниваем детей между собой и не заставляем зубрить. Наш педагог — союзник ребёнка, а не надзиратель с указкой.</p>
+            <p>После бесплатной диагностики мы знаем точно, что уже умеет ваш ребёнок, и работаем точечно — а не «по программе для всех».</p>
+            <div class="quote">«Хочу учиться — это место, где дети учатся хотеть учиться. Не потому что надо. А потому что интересно.»<br>— Татьяна Игоревна, основатель школы</div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section" id="programs">
+        <div class="pricing-header">
+            <h2>💰 Выберите подходящий тариф</h2>
+            <p>5 программ для любого возраста и цели</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('school')">Подготовка к школе 5-7 лет</button>
+            <button class="tab-btn" onclick="switchTab('summer')">Летние интенсивы</button>
+            <button class="tab-btn" onclick="switchTab('help')">Помощь школьнику 1-9 класс</button>
+        </div>
+
+        <!-- ШКОЛА -->
+        <div id="school" class="tab-content">
+            <div class="pricing-grid">
+                <!-- ПРОБНАЯ НЕДЕЛЯ -->
+                <div class="card">
+                    <div class="card-title">Пробная неделя</div>
+                    <div class="card-subtitle">Попробуйте перед покупкой</div>
+                    <div class="price">3 800 ₽</div>
+                    <div class="price-details">
+                        4 урока (2 раза в неделю)<br>
+                        <span class="price-per-hour">950 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>2 дня в неделю по 2 часа</li>
+                        <li>Диагностика уровня</li>
+                        <li>Знакомство с педагогом</li>
+                        <li>Гибкий график</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('trial')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+
+                <!-- БАЗОВЫЙ КУРС -->
+                <div class="card featured">
+                    <div class="badge">Мамы выбирают</div>
+                    <div class="card-title">Базовый курс</div>
+                    <div class="card-subtitle">2 месяца подготовки</div>
+                    <div class="price">25 200 ₽</div>
+                    <div class="price-details">
+                        36 уроков (2 раза в неделю)<br>
+                        <span class="price-per-hour">700 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>2 раза в неделю по 2 урока</li>
+                        <li>Чтение, письмо, счет</li>
+                        <li>Развитие памяти и логики</li>
+                        <li>Подготовка к школе</li>
+                        <li>Гибкое расписание</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('basic')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+
+                <!-- ИНТЕНСИВНЫЙ КУРС -->
+                <div class="card">
+                    <div class="card-title">Интенсивный курс</div>
+                    <div class="card-subtitle">Максимальный результат</div>
+                    <div class="price">39 600 ₽</div>
+                    <div class="price-details">
+                        72 урока (2 раза в неделю)<br>
+                        <span class="price-per-hour">550 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>2 раза в неделю по 4 урока</li>
+                        <li>Углубленная программа</li>
+                        <li>Индивидуальный подход</li>
+                        <li>Минимальная стоимость часа</li>
+                        <li>Максимум результата</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('intensive')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ЛЕТО -->
+        <div id="summer" class="tab-content hidden">
+            <div class="pricing-grid">
+                <!-- КОРОТКИЙ ИНТЕНСИВ -->
+                <div class="card">
+                    <div class="card-title">Короткий интенсив</div>
+                    <div class="card-subtitle">Одна неделя занятий</div>
+                    <div class="price">6 000 ₽</div>
+                    <div class="price-details">
+                        8 уроков (4 дня)<br>
+                        <span class="price-per-hour">750 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>Вт, чт с 11:00-14:00</li>
+                        <li>Или пн, ср с 16:00-19:00</li>
+                        <li>Полезное лето</li>
+                        <li>Новые друзья</li>
+                        <li>Игры и призы</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('short')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+
+                <!-- СТАНДАРТНЫЙ ИНТЕНСИВ -->
+                <div class="card featured">
+                    <div class="badge">Популярно</div>
+                    <div class="card-title">Стандартный интенсив</div>
+                    <div class="card-subtitle">2 недели занятий</div>
+                    <div class="price">10 400 ₽</div>
+                    <div class="price-details">
+                        16 уроков (8 дней)<br>
+                        <span class="price-per-hour">650 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>По 2 урока в день</li>
+                        <li>Ментальная арифметика</li>
+                        <li>Каллиграфия & письмо</li>
+                        <li>Новые навыки</li>
+                        <li>Скидка 10% до 15 мая</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('standard')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+
+                <!-- ПОЛНЫЙ ЛЕТНИЙ КУРС -->
+                <div class="card">
+                    <div class="card-title">Полный летний курс</div>
+                    <div class="card-subtitle">Весь месяц занятий</div>
+                    <div class="price">17 600 ₽</div>
+                    <div class="price-details">
+                        32 урока (16 дней)<br>
+                        <span class="price-per-hour">550 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>По 2-4 урока в день</li>
+                        <li>Все направления</li>
+                        <li>Таблица умножения</li>
+                        <li>Ускорение чтения</li>
+                        <li>Минимальная цена</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('full')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ПОМОЩЬ ШКОЛЬНИКУ -->
+        <div id="help" class="tab-content hidden">
+            <div class="pricing-grid">
+                <!-- КРАТКИЙ КУРС -->
+                <div class="card">
+                    <div class="card-title">Краткий курс</div>
+                    <div class="card-subtitle">1 неделя занятий</div>
+                    <div class="price">7 800 ₽</div>
+                    <div class="price-details">
+                        12 уроков (3 дня в неделю)<br>
+                        <span class="price-per-hour">650 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>Пн, ср, пт 10:00-14:00</li>
+                        <li>Помощь по предметам</li>
+                        <li>Разбор ошибок</li>
+                        <li>Подготовка к контрольным</li>
+                        <li>Индивидуальный подход</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('brief')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+
+                <!-- СТАНДАРТНЫЙ КУРС -->
+                <div class="card featured">
+                    <div class="badge">Популярно</div>
+                    <div class="card-title">Стандартный курс</div>
+                    <div class="card-subtitle">2 недели занятий</div>
+                    <div class="price">13 600 ₽</div>
+                    <div class="price-details">
+                        24 урока (3 дня в неделю)<br>
+                        <span class="price-per-hour">567 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>Пн, ср, пт 10:00-14:00</li>
+                        <li>Математика & русский</li>
+                        <li>Улучшение оценок</li>
+                        <li>Развитие логики</li>
+                        <li>Повышение уверенности</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('standardSchool')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+
+                <!-- ИНТЕНСИВНЫЙ КУРС -->
+                <div class="card">
+                    <div class="card-title">Интенсивный курс</div>
+                    <div class="card-subtitle">4 недели занятий</div>
+                    <div class="price">25 000 ₽</div>
+                    <div class="price-details">
+                        48 уроков (3 дня в неделю)<br>
+                        <span class="price-per-hour">521 ₽ за урок ✨</span>
+                    </div>
+                    <ul class="features">
+                        <li>Пн, ср, пт 10:00-14:00</li>
+                        <li>Полная переподготовка</li>
+                        <li>Закрытие пробелов</li>
+                        <li>Максимум внимания</li>
+                        <li>Гарантия результата</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="cta-button secondary" onclick="openModal('intensiveSchool')">Узнать подробнее</button>
+                        <button class="cta-button primary" onclick="scrollToForm()">Узнать навыки ребенка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ИНФОРМАЦИОННЫЙ БЛОК -->
+        <div class="info-block">
+            <h3>✨ Что включено во все программы?</h3>
+            <ul>
+                <li>Группы до 8 человек (максимум внимания)</li>
+                <li>Опытные педагоги с лицензией</li>
+                <li>Индивидуальный подход после диагностики</li>
+                <li>Минимальные домашние задания</li>
+                <li>Всё необходимое на занятиях</li>
+                <li>Гибкое расписание</li>
+                <li>Возможность переноса пропусков</li>
+                <li>Психолог в команде</li>
+                <li>Голосовая обратная связь после урока</li>
+                <li>Ежемесячные отчёты родителям</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- RESULTS SECTION -->
+    <section class="results" id="results">
+        <div class="results-container">
+            <h2>Реальные результаты за 8 лет работы</h2>
+            <div class="results-grid">
+                <div class="result-item">
+                    <div class="result-number">95%</div>
+                    <div class="result-text">детей идут в первый класс уверенно</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-number">1 200+</div>
+                    <div class="result-text">выпускников за 8 лет</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-number">+1,5</div>
+                    <div class="result-text">средний рост оценок за 3 месяца</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-number">8 лет</div>
+                    <div class="result-text">растём вместе с учениками</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRINCIPLES SECTION -->
+    <section class="principles">
+        <h2>5 принципов, которые работают</h2>
+        <div class="principles-grid">
+            <div class="principle">
+                <div class="principle-icon">👥</div>
+                <h3>Мини-группы до 8 человек</h3>
+                <p>Каждый ребёнок на виду. Никто не теряется на задней парте</p>
+            </div>
+            <div class="principle">
+                <div class="principle-icon">🎮</div>
+                <h3>Игровая форма обучения</h3>
+                <p>Ребёнок учится, думая что играет. Задания через сказки и квесты</p>
+            </div>
+            <div class="principle">
+                <div class="principle-icon">📋</div>
+                <h3>Индивидуальный план</h3>
+                <p>Не «для всех». Работаем с пробелами конкретного ребёнка после диагностики</p>
+            </div>
+            <div class="principle">
+                <div class="principle-icon">🧠</div>
+                <h3>Психолог в команде</h3>
+                <p>Страх ошибки и тревожность — половина проблем. Мы решаем это</p>
+            </div>
+            <div class="principle">
+                <div class="principle-icon">📱</div>
+                <h3>Обратная связь</h3>
+                <p>Голосовое сообщение в WhatsApp после каждого занятия</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEACHERS SECTION -->
+    <section class="teachers">
+        <div class="teachers-container">
+            <h2>Педагоги, которым можно доверять</h2>
+            <div class="teachers-grid">
+                <div class="teacher-card">
+                    <div class="teacher-avatar">👩‍🏫</div>
+                    <div class="teacher-info">
+                        <div class="teacher-name">Томара Ситникова</div>
+                        <div class="teacher-subject">Подготовка к школе</div>
+                        <div class="teacher-bio">Стаж 7 лет • Педагогическое + логопедическое образование</div>
+                        <div class="teacher-quote">«Главный принцип — ребёнок должен выходить с занятия с улыбкой, а не с облегчением»</div>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-avatar">👨‍🏫</div>
+                    <div class="teacher-info">
+                        <div class="teacher-name">Анна Иванова</div>
+                        <div class="teacher-subject">Математика 1–5 класс</div>
+                        <div class="teacher-bio">Стаж 5 лет • Педагогическое + психологическое образование</div>
+                        <div class="teacher-quote">«Математика — это про то, как думать. И думать можно научить любого»</div>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-avatar">👩‍🎓</div>
+                    <div class="teacher-info">
+                        <div class="teacher-name">Татьяна Пименова</div>
+                        <div class="teacher-subject">Русский язык и чтение</div>
+                        <div class="teacher-bio">Стаж 9 лет • Учитель начальных классов</div>
+                        <div class="teacher-quote">«Чтение с пониманием — суперсила. Это успех во всех предметах»</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq" id="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+                С какого возраста лучше начинать подготовку?
+                <span class="faq-toggle">▼</span>
+            </div>
+            <div class="faq-answer">
+                Оптимально — за 2–2,5 года до школы, то есть в 4–5 лет. В этом возрасте у ребёнка уже хватает усидчивости, но он ещё сохраняет природную любознательность. Чем раньше начать, тем плавнее пройдёт адаптация к школе.
+            </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+                Если ребёнок уже умеет читать и считать, не будет ли ему скучно?
+                <span class="faq-toggle">▼</span>
+            </div>
+            <div class="faq-answer">
+                Нет. В группе до 8 человек педагог видит уровень каждого ребёнка и подбирает индивидуальные задания. Читающим детям мы предлагаем более сложные тексты, развиваем скорость чтения и понимание, усложняем математику.
+            </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+                Что делать, если ребёнок не любит сидеть на месте?
+                <span class="faq-toggle">▼</span>
+            </div>
+            <div class="faq-answer">
+                Программа построена с учётом возраста: уроки чередуются с физкультминутками и пальчиковой гимнастикой, много заданий в игровой форме, поделки и творчество. За 2 месяца ребёнок постепенно привыкает к формату занятий.
+            </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+                Будут ли домашние задания?
+                <span class="faq-toggle">▼</span>
+            </div>
+            <div class="faq-answer">
+                Основной материал ребёнок осваивает на уроке. Домашние задания небольшие и носят рекомендательный характер: дочитать книжку, доделать поделку, потренировать письмо 10–15 минут.
+            </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+            <div class="faq-question">
+                Можно ли поменять группу или время, если расписание не подойдёт?
+                <span class="faq-toggle">▼</span>
+            </div>
+            <div class="faq-answer">
+                Да, всё гибко. Если в течение первой недели вы поймёте, что время неудобно — поможем перевестись в другую группу при наличии мест.
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM SECTION -->
+    <section class="form-section" id="form">
+        <div class="form-container">
+            <h2>Запишитесь на бесплатную диагностику</h2>
+            <p>Педагог проведёт мини-занятие и покажет, что умеет ваш ребёнок и где пробелы</p>
+            
+            <form onsubmit="handleFormSubmit(event)">
+                <div class="form-group">
+                    <label>Ваше имя</label>
+                    <input type="text" placeholder="Мария" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" placeholder="+7 (999) 999-99-99" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Возраст ребёнка</label>
+                    <input type="text" placeholder="5 лет / 2 класс" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Направление</label>
+                    <select required>
+                        <option>Выберите направление</option>
+                        <option>Подготовка к школе 5–7 лет</option>
+                        <option>Помощь школьнику 1–5 класс</option>
+                        <option>Летние интенсивы</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="privacy" required>
+                    <label for="privacy" style="display: inline; margin-left: 8px;">Я согласен с политикой конфиденциальности</label>
+                </div>
+
+                <button type="submit" class="form-submit">Записаться на диагностику</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#programs">Программы</a>
+                <a href="#method">Методика</a>
+                <a href="#faq">Вопросы</a>
+                <a href="tel:+79999999999">+7 (999) 999-99-99</a>
+            </div>
+            <p>© 2025 ООО «Хочу учиться» | Лицензия Департамента образования</p>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНЫЕ ОКНА ДЛЯ ТАРИФОВ -->
+
+    <!-- ПРОБНАЯ НЕДЕЛЯ (Подготовка) -->
+    <div id="trialModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Пробная неделя</h2>
+                <button class="modal-close" onclick="closeModal('trial')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Идеально подходит для:</strong> родителей, которые хотят убедиться, что программа подходит их ребёнку перед длительной покупкой.</p>
+                
+                <h3>📋 Что включено:</h3>
+                <ul>
+                    <li>4 урока за одну неделю</li>
+                    <li>Занятия 2 раза в неделю по 2 часа</li>
+                    <li>Бесплатная диагностика уровня подготовки ребёнка</li>
+                    <li>Знакомство с педагогом и методикой</li>
+                    <li>Возможность поменять время, если оно неудобно</li>
+                    <li>Все материалы и пособия включены</li>
+                </ul>
+                
+                <h3>⏰ Расписание (выбор):</h3>
+                <ul>
+                    <li>Вт, чт: 11:00-12:30 или 12:30-14:00</li>
+                    <li>Пн, ср: 16:00-17:30 или 17:30-19:00</li>
+                    <li>Пн, ср: 11:00-13:00 или 13:00-15:00</li>
+                </ul>
+                
+                <h3>👨‍👩‍👧‍👦 Размер группы:</h3>
+                <p>До 8 человек — педагог видит каждого ребёнка и подбирает индивидуальный подход</p>
+                
+                <h3>💡 Совет:</h3>
+                <p>Отличный способ попробовать! После пробной недели можно перейти на любой из наших полных курсов со скидкой 10%.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('trial')">Закрыть</button>
+                <button class="primary" onclick="closeModal('trial'); scrollToForm();">Записаться</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- БАЗОВЫЙ КУРС (Подготовка) -->
+    <div id="basicModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Базовый курс</h2>
+                <button class="modal-close" onclick="closeModal('basic')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Самый популярный выбор родителей!</strong> Полная подготовка к школе за 2 месяца с гибким расписанием.</p>
+                
+                <h3>📚 Программа включает:</h3>
+                <ul>
+                    <li>Обучение чтению и письму</li>
+                    <li>Арифметика в пределах 10 и счёт до 100</li>
+                    <li>Развитие фонематического слуха</li>
+                    <li>Развитие памяти и внимания</li>
+                    <li>Логическое мышление и пространственное ориентирование</li>
+                    <li>Подготовка руки к письму</li>
+                    <li>Развитие речи и окружающий мир</li>
+                </ul>
+                
+                <h3>⏰ Расписание (выбор):</h3>
+                <ul>
+                    <li>Вт, чт: 11:00-12:30 или 12:30-14:00</li>
+                    <li>Пн, ср: 16:00-17:30 или 17:30-19:00</li>
+                    <li>Пн, ср: 11:00-13:00 или 13:00-15:00</li>
+                </ul>
+                
+                <h3>📊 Интенсивность:</h3>
+                <p>2 раза в неделю по 2 урока = 36 уроков за 2 месяца</p>
+                
+                <h3>✨ Результаты:</h3>
+                <p>После курса дети выходят с полной готовностью к 1 классу, уверенностью в себе и интересом к обучению.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('basic')">Закрыть</button>
+                <button class="primary" onclick="closeModal('basic'); scrollToForm();">Зарегистрироваться</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ИНТЕНСИВНЫЙ КУРС (Подготовка) -->
+    <div id="intensiveModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Интенсивный курс</h2>
+                <button class="modal-close" onclick="closeModal('intensive')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Для тех, кому нужна максимальная подготовка!</strong> Углубленная программа с большим объёмом материала и индивидуальным подходом.</p>
+                
+                <h3>🚀 Преимущества:</h3>
+                <ul>
+                    <li>Двойной объём занятий (72 часа вместо 36)</li>
+                    <li>Более глубокое изучение каждой темы</li>
+                    <li>Дополнительные материалы и домашние задания</li>
+                    <li>Максимальный индивидуальный подход к каждому ребёнку</li>
+                    <li>Рекомендуется детям, которые отстают в развитии</li>
+                </ul>
+                
+                <h3>⏰ Расписание:</h3>
+                <ul>
+                    <li>Вт, чт: 11:00-14:00</li>
+                    <li>Пн, ср: 16:00-19:00</li>
+                    <li>Пн, ср: 11:00-14:00</li>
+                </ul>
+                
+                <h3>💰 Экономия:</h3>
+                <p>550 ₽ за урок — на 27% дешевле, чем пробная неделя!</p>
+                
+                <h3>⭐ Совет:</h3>
+                <p>Лучший выбор для детей с большой разницей в развитии или если нужна очень тщательная подготовка.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('intensive')">Закрыть</button>
+                <button class="primary" onclick="closeModal('intensive'); scrollToForm();">Записаться</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- КОРОТКИЙ ИНТЕНСИВ (Лето) -->
+    <div id="shortModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Короткий интенсив</h2>
+                <button class="modal-close" onclick="closeModal('short')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Лучше, чем сидеть дома!</strong> Неделя интенсивного обучения летом по очень привлекательной цене.</p>
+                
+                <h3>🌞 Летние направления:</h3>
+                <ul>
+                    <li>Ментальная арифметика 6+</li>
+                    <li>Каллиграфия (чистописание)</li>
+                    <li>Скорочтение</li>
+                    <li>Таблица умножения</li>
+                    <li>Игры, призы и новые друзья</li>
+                </ul>
+                
+                <h3>⏰ Расписание:</h3>
+                <ul>
+                    <li>Вт, чт с 11:00-14:00</li>
+                    <li>Или пн, ср с 16:00-19:00</li>
+                </ul>
+                
+                <h3>👥 Атмосфера:</h3>
+                <p>Группы до 8 человек, весёлые занятия в ТРЦ, печеньки и новые друзья!</p>
+                
+                <h3>💡 Идеально для:</h3>
+                <p>Детей 7-14 лет, которые хотят не просто отдохнуть, но и получить новые навыки летом.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('short')">Закрыть</button>
+                <button class="primary" onclick="closeModal('short'); scrollToForm();">Записаться</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- СТАНДАРТНЫЙ ИНТЕНСИВ (Лето) -->
+    <div id="standardModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Стандартный интенсив</h2>
+                <button class="modal-close" onclick="closeModal('standard')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Оптимальный выбор большинства родителей!</strong> 2 недели занятий летом = значительный прогресс в нужных навыках.</p>
+                
+                <h3>📚 Программа:</h3>
+                <ul>
+                    <li>Ментальная арифметика — развитие логики и скорости мышления</li>
+                    <li>Каллиграфия — красивый почерк к школе</li>
+                    <li>Скорочтение — читают в 2-3 раза быстрее</li>
+                    <li>Развивающие игры и творчество</li>
+                </ul>
+                
+                <h3>⏰ График:</h3>
+                <p>По 2 урока в день, вт-чт (11:00-14:00) или пн-ср (16:00-19:00)</p>
+                
+                <h3>🎁 Специальное предложение:</h3>
+                <p>Скидка 10% при оплате до 15 мая 2026 года!</p>
+                
+                <h3>💪 За 2 недели ребёнок:</h3>
+                <ul>
+                    <li>Научится быстро считать в уме</li>
+                    <li>Улучшит почерк на 50%</li>
+                    <li>Будет читать в 2 раза быстрее</li>
+                    <li>Найдёт новых друзей</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('standard')">Закрыть</button>
+                <button class="primary" onclick="closeModal('standard'); scrollToForm();">Забронировать место</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ПОЛНЫЙ ЛЕТНИЙ КУРС -->
+    <div id="fullModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Полный летний курс</h2>
+                <button class="modal-close" onclick="closeModal('full')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Максимум результата за лето!</strong> Весь месяц занятий — ребёнок занят полезными делами и видит значительные прогресс.</p>
+                
+                <h3>🌟 Полная программа включает:</h3>
+                <ul>
+                    <li>Ментальная арифметика (развитие обоих полушарий мозга)</li>
+                    <li>Каллиграфия — коррекция почерка</li>
+                    <li>Скорочтение и ускорение чтения</li>
+                    <li>Таблица умножения (быстро и легко)</li>
+                    <li>Основы финансовой грамотности</li>
+                    <li>Творческие занятия и игры</li>
+                </ul>
+                
+                <h3>⏰ Интенсивность:</h3>
+                <p>По 2-4 урока в день на выбор. Гибкий график — можно ходить несколько дней в неделю или каждый день.</p>
+                
+                <h3>🎯 Результаты после курса:</h3>
+                <ul>
+                    <li>Считают в уме быстро и уверенно</li>
+                    <li>Красивый почерк</li>
+                    <li>Читают в 2-3 раза быстрее</li>
+                    <li>Знают таблицу умножения наизусть</li>
+                    <li>Развитие памяти и внимания на 30%</li>
+                </ul>
+                
+                <h3>💰 Цена:</h3>
+                <p>550 ₽ за урок — минимальная стоимость в нашем центре!</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('full')">Закрыть</button>
+                <button class="primary" onclick="closeModal('full'); scrollToForm();">Узнать больше</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- КРАТКИЙ КУРС (Помощь школьнику) -->
+    <div id="briefModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Краткий курс</h2>
+                <button class="modal-close" onclick="closeModal('brief')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Идеально для:</strong> родителей, чей ребёнок отстаёт по одному-двум предметам и нужна скорая помощь.</p>
+                
+                <h3>📚 Что включено:</h3>
+                <ul>
+                    <li>12 уроков за одну неделю (3 дня в неделю)</li>
+                    <li>По 4 часа в день интенсивных занятий</li>
+                    <li>Помощь по основным предметам (математика, русский)</li>
+                    <li>Разбор ошибок и пробелов</li>
+                    <li>Подготовка к контрольным и самостоятельным</li>
+                </ul>
+                
+                <h3>⏰ Расписание:</h3>
+                <p>Пн, ср, пт 10:00-14:00 (выбор времени возможен)</p>
+                
+                <h3>👨‍🏫 Преподаватели:</h3>
+                <p>Опытные учителя с лицензией и квалификацией</p>
+                
+                <h3>💡 Результат:</h3>
+                <p>После курса ребёнок лучше понимает материал, уверен в себе, улучшаются оценки.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('brief')">Закрыть</button>
+                <button class="primary" onclick="closeModal('brief'); scrollToForm();">Записаться</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- СТАНДАРТНЫЙ КУРС (Помощь школьнику) -->
+    <div id="standardSchoolModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Стандартный курс</h2>
+                <button class="modal-close" onclick="closeModal('standardSchool')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Самый популярный выбор!</strong> 2 недели интенсивной помощи по предметам школьной программы.</p>
+                
+                <h3>📚 Программа включает:</h3>
+                <ul>
+                    <li>Математика — разбор сложных тем, подготовка к контрольным</li>
+                    <li>Русский язык — орфография, пунктуация, письменная речь</li>
+                    <li>Улучшение оценок по школьным предметам</li>
+                    <li>Развитие логики и аналитического мышления</li>
+                    <li>Повышение уверенности в своих знаниях</li>
+                </ul>
+                
+                <h3>⏰ График:</h3>
+                <ul>
+                    <li>3 дня в неделю (пн, ср, пт)</li>
+                    <li>По 4 часа в день</li>
+                    <li>Время: 10:00-14:00</li>
+                </ul>
+                
+                <h3>📊 Интенсивность:</h3>
+                <p>24 урока за 2 недели = 567 ₽ за урок</p>
+                
+                <h3>✨ Результаты:</h3>
+                <p>Ребёнок подтянет оценки, поймёт пройденный материал, получит уверенность в учёбе.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('standardSchool')">Закрыть</button>
+                <button class="primary" onclick="closeModal('standardSchool'); scrollToForm();">Записаться</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ИНТЕНСИВНЫЙ КУРС (Помощь школьнику) -->
+    <div id="intensiveSchoolModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Интенсивный курс</h2>
+                <button class="modal-close" onclick="closeModal('intensiveSchool')">&times;</button>
+            </div>
+            <div class="modal-details">
+                <p><strong>Для тех, кому нужна максимальная помощь!</strong> Полная переподготовка за месяц с закрытием всех пробелов.</p>
+                
+                <h3>🚀 Преимущества:</h3>
+                <ul>
+                    <li>Четыре недели интенсивных занятий</li>
+                    <li>Полное закрытие пробелов в знаниях</li>
+                    <li>Максимум внимания к каждому ребёнку</li>
+                    <li>Индивидуальная программа обучения</li>
+                    <li>Гарантия улучшения оценок</li>
+                </ul>
+                
+                <h3>⏰ Расписание:</h3>
+                <ul>
+                    <li>3 дня в неделю (пн, ср, пт)</li>
+                    <li>По 4 часа в день</li>
+                    <li>Время: 10:00-14:00</li>
+                </ul>
+                
+                <h3>📊 Объём:</h3>
+                <p>48 уроков за 4 недели = 521 ₽ за урок (максимальная экономия!)</p>
+                
+                <h3>⭐ Результаты гарантированы:</h3>
+                <p>После курса ребёнок уверен в школьных знаниях, улучшены оценки, восстановлена база по всем предметам.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="secondary" onclick="closeModal('intensiveSchool')">Закрыть</button>
+                <button class="primary" onclick="closeModal('intensiveSchool'); scrollToForm();">Записаться</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tab) {
+            document.querySelectorAll('.tab-content').forEach(el => {
+                el.classList.add('hidden');
+            });
+            
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.getElementById(tab).classList.remove('hidden');
+            event.target.classList.add('active');
+        }
+
+        function scrollToForm() {
+            document.getElementById('form').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function toggleFaq(element) {
+            element.classList.toggle('active');
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            alert('Спасибо! Мы свяжемся с вами в ближайшее время.\n\nПо вопросам: +7 (999) 999-99-99');
+            e.target.reset();
+        }
+
+        // Modal functions
+        function openModal(modalName) {
+            const modal = document.getElementById(modalName + 'Modal');
+            if (modal) {
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal(modalName) {
+            const modal = document.getElementById(modalName + 'Modal');
+            if (modal) {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Закрытие модального окна при клике на фон
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+    </script>
+</body>
+</html>
